@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171914">
+  <meta name="description" content="Eine verständliche Reise durch die Geschichte Roms: vom sagenhaften Anfang über Republik und Kaiserzeit bis zum Ende des Weströmischen Reichs und Byzanz.">
+  <title>ROMA — Eine Geschichte des Römischen Reiches</title>
+  <style>
+    :root{--ink:#f4efe4;--muted:#c0b9a8;--gold:#d8b46b;--red:#a84b37;--bg:#171914;--panel:#20221c;--line:#39392f;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;scroll-behavior:smooth}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans)}a{color:var(--gold)}a:hover{color:#f4d893}button{font:inherit}::selection{background:var(--gold);color:var(--bg)}
+    .skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#171914;padding:.6rem 1rem;z-index:10}.skip:focus{left:1rem}
+    header{min-height:90vh;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(17,19,16,.22),#171914 98%),radial-gradient(ellipse at 70% 15%,#745039 0,transparent 36%),linear-gradient(130deg,#263029 0%,#4a3228 52%,#181a16 100%);position:relative;overflow:hidden}
+    header:before{content:'SPQR';position:absolute;right:-2rem;bottom:-5rem;font:clamp(12rem,35vw,34rem)/1 var(--serif);font-weight:bold;letter-spacing:-.1em;color:rgba(244,239,228,.045);pointer-events:none}
+    nav{height:74px;padding:0 clamp(1.2rem,6vw,6rem);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;position:relative;z-index:2}.brand{font:700 1rem var(--serif);letter-spacing:.2em;color:var(--ink);text-decoration:none}.navlinks{display:flex;gap:1.6rem;list-style:none;padding:0;margin:0}.navlinks a{color:var(--ink);font-size:.84rem;text-decoration:none}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:var(--ink);padding:.35rem .7rem;border-radius:4px}
+    .hero{width:min(1120px,88%);margin:auto;position:relative;z-index:1;padding:5rem 0 8rem}.eyebrow{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.hero h1{font:clamp(4rem,12vw,9.5rem)/.87 var(--serif);letter-spacing:-.065em;margin:1.2rem 0 1.5rem;max-width:900px}.hero h1 em{font-weight:400;color:var(--gold)}.hero p{max-width:610px;color:#e3ddcf;font-size:clamp(1.05rem,2vw,1.3rem)}.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}.button{display:inline-block;padding:.8rem 1.15rem;border:1px solid var(--gold);color:var(--ink);text-decoration:none;font-size:.88rem}.button.primary{background:var(--gold);color:#201e18;font-weight:700}.button:hover{background:#f0d18a;color:#201e18}.hero-note{margin-top:4.5rem;color:#c7c0b2;font:italic .92rem var(--serif)}
+    main{width:min(1120px,88%);margin:auto}.intro{padding:5.5rem 0 4rem;display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;border-bottom:1px solid var(--line)}.intro h2,.section-title{font:clamp(2rem,4vw,3.2rem)/1.1 var(--serif);letter-spacing:-.03em;margin:.4rem 0}.intro p{margin:0;color:var(--muted)}
+    section.content{padding:5.5rem 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:.6fr 1.4fr;gap:3rem;margin-bottom:2.5rem}.section-head p{color:var(--muted);max-width:650px;margin:.3rem 0}.kicker{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{background:var(--panel);border:1px solid var(--line);padding:1.4rem;min-height:220px}.card .num{font:1.4rem var(--serif);color:var(--gold)}.card h3{font:1.4rem/1.2 var(--serif);margin:.7rem 0}.card p{color:var(--muted);font-size:.94rem;margin:0}.callout{border-left:2px solid var(--gold);padding:.3rem 0 .3rem 1rem;color:#e5ddcb;margin:2rem 0 0}.callout strong{color:var(--gold)}
+    .timeline{position:relative;margin:3rem 0 0;padding-left:1.7rem;border-left:1px solid #7e704f}.event{position:relative;padding:0 0 2.2rem 1.2rem}.event:before{content:'';position:absolute;left:-2.06rem;top:.55rem;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--bg)}.event time{color:var(--gold);font:1.1rem var(--serif)}.event h3{font:1.3rem var(--serif);margin:.1rem 0 .3rem}.event p{color:var(--muted);margin:0;max-width:800px}.tag{display:inline-block;color:#d4c9ad;border:1px solid #55503f;padding:.08rem .4rem;font-size:.72rem;margin-left:.4rem;vertical-align:middle}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.panel{padding:1.7rem;background:var(--panel);border:1px solid var(--line)}.panel h3{font:1.5rem var(--serif);margin:.1rem 0 .7rem}.panel p,.panel li{color:var(--muted)}.panel ul{padding-left:1.2rem;margin-bottom:0}.map-note{padding:1.4rem;background:linear-gradient(110deg,#3b3024,#22231c);border:1px solid #594d38;margin-top:1rem}.map-note strong{color:var(--gold)}
+    .legacy{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.legacy article{border-top:1px solid var(--gold);padding:1.2rem .2rem}.legacy h3{font:1.35rem var(--serif);margin:.1rem 0}.legacy p{color:var(--muted);margin:0}
+    .sources{font-size:.9rem;color:var(--muted)}.sources li{padding:.35rem 0}.sources a{color:var(--gold)}footer{padding:3rem 6%;background:#10120f;color:var(--muted);font-size:.85rem}footer .foot{width:min(1120px,100%);margin:auto;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}footer strong{color:var(--ink)}
+    @media(max-width:760px){.menu{display:block}.navlinks{display:none;position:absolute;top:73px;right:5%;left:5%;background:#20221c;padding:1rem;flex-direction:column;gap:.7rem;border:1px solid var(--line)}.navlinks.open{display:flex}.intro,.section-head{grid-template-columns:1fr;gap:1rem}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.hero{padding:4rem 0 5rem}.hero-note{margin-top:2.5rem}}
+    @media(max-width:480px){.grid,.legacy{grid-template-columns:1fr}.card{min-height:0}nav{padding:0 6%}main{width:88%}section.content{padding:4rem 0}.hero h1{font-size:4rem}}
+    @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <header id="top">
+    <nav aria-label="Hauptnavigation">
+      <a class="brand" href="#top">ROMA · GESCHICHTE</a>
+      <button class="menu" aria-expanded="false" aria-controls="navlinks">Menü</button>
+      <ul class="navlinks" id="navlinks">
+        <li><a href="#anfang">Anfang</a></li><li><a href="#republik">Republik</a></li><li><a href="#kaiserzeit">Kaiserzeit</a></li><li><a href="#alltag">Alltag</a></li><li><a href="#ende">Ende & Erbe</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Eine Reise durch mehr als tausend Jahre</div>
+      <h1>ROMA<br><em>und sein Reich</em></h1>
+      <p>Wie wurde aus einer Stadt am Tiber eine Macht rund um das Mittelmeer? Und was bedeutet es eigentlich, dass Rom „unterging“?</p>
+      <div class="hero-actions"><a class="button primary" href="#anfang">Geschichte entdecken ↓</a><a class="button" href="#zeitstrahl">Zum Zeitstrahl</a></div>
+      <div class="hero-note">„Alle Wege führen nach Rom“ — aber Roms Geschichte führte weit über die Stadt hinaus.</div>
+    </div>
+  </header>
+  <main id="inhalt">
+    <div class="intro"><div><div class="kicker">Der große Überblick</div><h2>Eine Stadt.<br>Viele Jahrhunderte.</h2></div><p>Die Geschichte des antiken Rom wird meist in drei politische Abschnitte geteilt: Königszeit, Republik und Kaiserzeit. Das Reich wuchs rund um das Mittelmeer, verband sehr unterschiedliche Völker und hinterließ Spuren in Recht, Sprache, Architektur und Politik. Seine Geschichte endet nicht an einem einzigen Datum: Im Westen verlor der Kaiser 476 n. Chr. seine Macht, während das oströmische Reich mit Hauptstadt Konstantinopel noch fast tausend Jahre weiterbestand.</p></div>
+    <section class="content" id="anfang">
+      <div class="section-head"><div><div class="kicker">01 · Der Anfang</div><h2 class="section-title">Vom Mythos zur Stadt</h2></div><p>Rom entstand am Tiber in Mittelitalien. Die Römer erzählten ihre Anfänge mit einer Gründungslegende — die tatsächliche Besiedlung der Gegend entwickelte sich schrittweise.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">753 v. Chr.</div><h3>Romulus und Remus</h3><p>Der Sage nach gründete Romulus Rom, nachdem er seinen Zwillingsbruder Remus besiegt hatte. 753 v. Chr. ist das traditionelle Gründungsdatum, kein archäologisch gesicherter Geburtstag der Stadt.</p></article>
+        <article class="card"><div class="num">Königszeit</div><h3>Sieben Könige?</h3><p>Römische Autoren überlieferten eine Reihe von Königen, darunter Romulus und Tarquinius Superbus. Für die frühe Zeit vermischen sich Erinnerung, Legende und spätere politische Deutung.</p></article>
+        <article class="card"><div class="num">509 v. Chr.</div><h3>Die Republik beginnt</h3><p>Nach römischer Überlieferung wurde der letzte König vertrieben. An die Stelle der Monarchie trat eine Republik mit jährlich gewählten Amtsträgern und einem mächtigen Senat.</p></article>
+      </div>
+      <div class="callout"><strong>Mythos und Geschichte:</strong> Die Gründungserzählung verrät viel darüber, wie die Römer sich selbst verstanden. Sie ist aber kein Augenzeugenbericht über die Entstehung der Stadt.</div>
+    </section>
+    <section class="content" id="republik">
+      <div class="section-head"><div><div class="kicker">02 · 509–27 v. Chr.</div><h2 class="section-title">Die Republik</h2></div><p>„Res publica“ bedeutet ungefähr „öffentliche Sache“. Rom war keine Demokratie im heutigen Sinn: Einfluss und Rechte waren ungleich verteilt, und politische Macht lag lange vor allem bei wohlhabenden Familien.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">Ämter & Senat</div><h3>Geteilte Macht</h3><p>Zwei Konsuln führten das Gemeinwesen und das Heer jeweils für ein Jahr. Senatoren berieten über Politik und Finanzen. Volksversammlungen wählten Amtsträger und stimmten über Gesetze ab.</p></article>
+        <article class="card"><div class="num">Plebejer & Patrizier</div><h3>Wer durfte mitreden?</h3><p>Die Gesellschaft war in Gruppen mit sehr unterschiedlichen Rechten und Möglichkeiten gegliedert. In langen Konflikten erkämpften Plebejer politische Zugänge; Frauen blieben von formellen Ämtern ausgeschlossen.</p></article>
+        <article class="card"><div class="num">264–146 v. Chr.</div><h3>Karthago & Mittelmeer</h3><p>In den Punischen Kriegen kämpfte Rom gegen Karthago. Nach dem Sieg über Hannibal und der Zerstörung Karthagos wurde Rom zur führenden Macht im westlichen Mittelmeer.</p></article>
+      </div>
+      <div class="split" style="margin-top:1rem">
+        <article class="panel"><h3>Expansion und ihre Folgen</h3><p>Eroberungen brachten Land, Steuern, Beute und versklavte Menschen nach Rom. Gleichzeitig wuchsen soziale Gegensätze. Kleinbauern gerieten unter Druck, während einzelne Feldherren immer größere Heere und politische Anhängerschaften kontrollierten.</p></article>
+        <article class="panel"><h3>Vom Bürgerkrieg zur Alleinherrschaft</h3><p>Im 1. Jahrhundert v. Chr. erschütterten Bürgerkriege die Republik. Julius Caesar wurde Diktator auf Lebenszeit und 44 v. Chr. ermordet. Sein Adoptivsohn Octavian setzte sich gegen Rivalen durch und erhielt 27 v. Chr. den Namen Augustus.</p></article>
+      </div>
+      <div class="callout"><strong>Wichtig:</strong> Julius Caesar war entscheidend für den Untergang der Republik, aber nicht der erste römische Kaiser. Diese Rolle wird Augustus zugeschrieben.</div>
+    </section>
+    <section class="content" id="kaiserzeit">
+      <div class="section-head"><div><div class="kicker">03 · Ab 27 v. Chr.</div><h2 class="section-title">Die Kaiserzeit</h2></div><p>Augustus schuf eine neue Ordnung: Die republikanischen Ämter bestanden weiter, doch der Kaiser bündelte die entscheidende militärische und politische Macht. Historiker nennen die frühe Kaiserzeit oft Prinzipat.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">27 v. Chr.–14 n. Chr.</div><h3>Augustus ordnet Rom</h3><p>Nach Jahrzehnten der Kriege brachte Augustus Stabilität und baute Verwaltung und Heer um. Die lange Friedensphase, die später Pax Romana genannt wurde, war relativ — Grenzkriege und Aufstände gab es weiterhin.</p></article>
+        <article class="card"><div class="num">1.–2. Jahrhundert</div><h3>Reich auf dem Höhepunkt</h3><p>Unter Kaisern wie Trajan erreichte das Reich seine größte territoriale Ausdehnung. Straßen, Häfen und Schifffahrtsrouten verbanden die Provinzen; Rom war eine Weltmacht mit vielen Sprachen und lokalen Traditionen.</p></article>
+        <article class="card"><div class="num">212 n. Chr.</div><h3>Das Bürgerrecht wird weiter</h3><p>Kaiser Caracalla verlieh durch die Constitutio Antoniniana den meisten freien Bewohnern des Reiches das römische Bürgerrecht. Die genaue Reichweite und einzelne Ausnahmen werden in der Forschung diskutiert.</p></article>
+      </div>
+      <div class="split" style="margin-top:1rem">
+        <article class="panel"><h3>Heer, Grenzen und Provinzen</h3><p>Legionen und Hilfstruppen sicherten Grenzen und konnten Kaiser machen oder stürzen. Statthalter verwalteten Provinzen, in denen Städte oft eigene Einrichtungen behielten. Die Grenzen waren keine überall geschlossene Mauer: Flüsse, Wüsten, Straßen und befestigte Abschnitte bildeten unterschiedliche Grenzräume.</p></article>
+        <article class="panel"><h3>Götter und Christentum</h3><p>Die römische Religion umfasste viele Gottheiten und regionale Kulte. Das Christentum entstand im 1. Jahrhundert in einer römischen Provinz. Christen wurden zeitweise verfolgt; unter Konstantin wurde die Religion im 4. Jahrhundert gefördert. 380 erhob ein kaiserliches Edikt das nicänische Christentum zur Reichsreligion.</p></article>
+      </div>
+      <div class="callout"><strong>Keine reine Friedenszeit:</strong> „Pax Romana“ beschreibt eine längere Phase relativer innerer Stabilität, nicht das Ende von Gewalt, Eroberung oder Widerstand.</div>
+    </section>
+    <section class="content" id="alltag">
+      <div class="section-head"><div><div class="kicker">04 · Menschen & Alltag</div><h2 class="section-title">Leben im Reich</h2></div><p>Es gab nicht „den“ römischen Alltag. Das Leben einer Senatorenfamilie in Rom unterschied sich stark von dem eines Bauern in Ägypten, einer Händlerin in einer Provinzstadt oder eines Soldaten am Rhein.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">Stadtleben</div><h3>Wohnen und Versorgung</h3><p>Reiche Familien lebten oft in Häusern mit Innenhof; viele Stadtbewohner in mehrstöckigen Mietshäusern. Wasserleitungen, Brunnen, Bäder und Märkte prägten große Städte. Rom organisierte Getreideversorgung für einen Teil der Bevölkerung.</p></article>
+        <article class="card"><div class="num">Arbeit & Handel</div><h3>Ein vernetztes Meer</h3><p>Getreide, Wein, Olivenöl, Keramik, Metalle und Luxuswaren zirkulierten über Straßen und Seewege. Händler, Handwerker, Seeleute und Landarbeiter trugen die Wirtschaft. Der Wohlstand beruhte auch auf Eroberung und Zwangsarbeit.</p></article>
+        <article class="card"><div class="num">Status & Unfreiheit</div><h3>Eine ungleiche Gesellschaft</h3><p>Recht und Alltag hingen von Geschlecht, Herkunft, Reichtum und Rechtsstatus ab. Versklavte Menschen mussten in Haushalten, Werkstätten, Bergwerken und auf Feldern arbeiten. Freilassungen kamen vor, beendeten aber nicht alle Abhängigkeiten.</p></article>
+        <article class="card"><div class="num">Familie</div><h3>Recht und Wirklichkeit</h3><p>Das Ideal der mächtigen Hausväter beschreibt nicht jede Familie. Frauen konnten je nach Zeit und Status Besitz verwalten und Einfluss ausüben, waren aber von vielen öffentlichen Ämtern ausgeschlossen. Kindheit und Familienformen waren vielfältig.</p></article>
+        <article class="card"><div class="num">Unterhaltung</div><h3>Bad, Theater, Arena</h3><p>Öffentliche Bäder waren Orte für Körperpflege und Begegnung. Theater, Wagenrennen und Gladiatorenkämpfe zogen Publikum an. Die Spiele waren politisches Schauspiel und Unterhaltung — und konnten für Beteiligte tödlich sein.</p></article>
+        <article class="card"><div class="num">Sprache</div><h3>Latein und Griechisch</h3><p>Latein dominierte besonders im Westen, Griechisch war im Osten weit verbreitet. Viele Menschen sprachen weitere lokale Sprachen. Aus dem Latein entwickelten sich unter anderem Italienisch, Französisch, Spanisch, Portugiesisch und Rumänisch.</p></article>
+      </div>
+    </section>
+    <section class="content" id="zeitstrahl">
+      <div class="section-head"><div><div class="kicker">05 · Orientierung</div><h2 class="section-title">Der Zeitstrahl</h2></div><p>Die Daten der Frühzeit sind zum Teil traditionell überliefert. Jahreszahlen nach Christi Geburt werden hier mit „n. Chr.“ angegeben.</p></div>
+      <div class="timeline">
+        <article class="event"><time>753 v. Chr. · traditionell</time><h3>Gründung Roms</h3><p>Das überlieferte Datum für die Gründung durch Romulus; die Besiedlung am Tiber reicht weiter zurück.</p></article>
+        <article class="event"><time>509 v. Chr. · traditionell</time><h3>Beginn der Republik</h3><p>Nach römischer Tradition wird der letzte König vertrieben und eine Republik eingerichtet.</p></article>
+        <article class="event"><time>264–146 v. Chr.</time><h3>Punische Kriege</h3><p>Rom besiegt Karthago und baut seine Macht im westlichen Mittelmeer aus.</p></article>
+        <article class="event"><time>44 v. Chr.</time><h3>Ermordung Julius Caesars</h3><p>Caesar wird im Senat ermordet; die Bürgerkriege gehen weiter.</p></article>
+        <article class="event"><time>27 v. Chr.</time><h3>Augustus wird Princeps</h3><p>Octavian erhält den Namen Augustus. Üblicher Startpunkt der römischen Kaiserzeit.</p></article>
+        <article class="event"><time>ca. 117 n. Chr.</time><h3>Größte territoriale Ausdehnung</h3><p>Unter Kaiser Trajan umfasst das Reich seine größte Ausdehnung.</p></article>
+        <article class="event"><time>212 n. Chr.</time><h3>Constitutio Antoniniana</h3><p>Caracalla weitet das römische Bürgerrecht auf die meisten freien Reichsbewohner aus.</p></article>
+        <article class="event"><time>284 n. Chr.</time><h3>Diokletian wird Kaiser</h3><p>Reformen verändern Verwaltung und Herrschaft; später wird die Macht auf mehrere Kaiser verteilt.</p></article>
+        <article class="event"><time>330 n. Chr.</time><h3>Konstantinopel</h3><p>Konstantin weiht die neue Hauptstadt am Bosporus ein. Die Stadt heißt heute Istanbul.</p></article>
+        <article class="event"><time>395 n. Chr.</time><h3>Dauerhafte Verwaltungsteilung</h3><p>Nach dem Tod Theodosius’ I. regieren seine Söhne die westliche und östliche Reichshälfte. Die Teilung entstand schrittweise und war nicht einfach ein einzelner Trennungsakt.</p></article>
+        <article class="event"><time>476 n. Chr.</time><h3>Ende des westlichen Kaisertums</h3><p>Der Heerführer Odoaker setzt Romulus Augustulus ab. Das ist ein gebräuchliches Datum für das Ende des Weströmischen Reiches.</p></article>
+        <article class="event"><time>1453 n. Chr.</time><h3>Fall Konstantinopels</h3><p>Die Osmanen erobern Konstantinopel. Damit endet das Oströmische Reich, das heute meist Byzantinisches Reich genannt wird.</p></article>
+      </div>
+    </section>
+    <section class="content" id="ende">
+      <div class="section-head"><div><div class="kicker">06 · Wandel & Fortleben</div><h2 class="section-title">Wie endete Rom?</h2></div><p>Es gab keinen einzigen Moment, in dem das ganze Römische Reich verschwand. Krisen, Machtkämpfe, wirtschaftliche Belastungen, militärischer Druck und politische Veränderungen wirkten über Generationen zusammen.</p></div>
+      <div class="split">
+        <article class="panel"><h3>Warum wurde der Westen schwächer?</h3><ul><li>Häufige Bürgerkriege und wechselnde Kaiser schwächten die politische Stabilität.</li><li>Das Heer brauchte Geld und verlässliche Versorgung; Steuern und Verwaltung gerieten unter Druck.</li><li>Gruppen wie Goten und Vandalen kämpften, siedelten sich an oder wurden Verbündete — die Beziehungen waren nicht immer gleich.</li><li>Die östliche Reichshälfte verfügte über größere Städte und Ressourcen und überstand viele Krisen länger.</li></ul></article>
+        <article class="panel"><h3>476 ist ein Zeichen, kein Lichtschalter</h3><p>Als Odoaker 476 den letzten westlichen Kaiser absetzte, blieb vieles bestehen: römisches Recht, Städte, lateinische Verwaltung und christliche Institutionen. Der Osten mit Zentrum Konstantinopel blieb ein römisches Reich. Seine Bewohner nannten sich selbst Römer; „Byzantiner“ ist eine spätere Bezeichnung.</p></article>
+      </div>
+      <div class="map-note"><strong>Also: Wann endete Rom?</strong> Für das westliche Kaisertum wird meist 476 n. Chr. genannt. Für das Oströmische Reich ist 1453 n. Chr. das übliche Enddatum. Welche Antwort passt, hängt davon ab, welchen Teil der römischen Geschichte man meint.</div>
+    </section>
+    <section class="content" id="erbe">
+      <div class="section-head"><div><div class="kicker">07 · Das Erbe</div><h2 class="section-title">Was Rom hinterließ</h2></div><p>Römische Ideen und Bauwerke wirken bis heute nach — oft verändert und durch viele spätere Kulturen weiterentwickelt.</p></div>
+      <div class="legacy">
+        <article><h3>Recht & Politik</h3><p>Römische Rechtsbegriffe prägten spätere Rechtssysteme. Auch die Republik und ihre Ämter wurden in späteren Jahrhunderten als Vorbilder und Warnungen gelesen.</p></article>
+        <article><h3>Sprache & Schrift</h3><p>Latein beeinflusste viele europäische Sprachen und blieb lange eine Sprache von Bildung, Kirche und Verwaltung.</p></article>
+        <article><h3>Bauen & Technik</h3><p>Straßen, Brücken, Aquädukte, Kuppeln und Beton zeigen römisches Ingenieurwissen. Viele Bauwerke wurden über Jahrhunderte genutzt oder umgebaut.</p></article>
+        <article><h3>Ein gemeinsamer Mittelmeerraum</h3><p>Handel, Migration, Herrschaft und kultureller Austausch verbanden Regionen. Diese Verbindungen brachten Wohlstand, aber auch Eroberung, Ausbeutung und gewaltsame Unterwerfung.</p></article>
+      </div>
+    </section>
+    <section class="content" id="quellen">
+      <div class="section-head"><div><div class="kicker">Weiterlesen</div><h2 class="section-title">Quellen & Orientierung</h2></div><p>Diese Seite ist ein Einstieg und keine vollständige Enzyklopädie. Die verlinkten Texte stammen von Museen, Hochschulen und Bildungsangeboten. Bei antiken Ereignissen können Quellen voneinander abweichen.</p></div>
+      <ul class="sources">
+        <li><a href="https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d" target="_blank" rel="noopener noreferrer">The Metropolitan Museum of Art: The Roman Empire (27 B.C.–393 A.D.)</a> — Überblick über Kaiserzeit, Kultur und Teilung.</li>
+        <li><a href="https://smarthistory.org/introduction-to-ancient-rome/" target="_blank" rel="noopener noreferrer">Smarthistory: Ancient Rome, an introduction</a> — gut verständliche Einführung zu Roms Entwicklung und Kunst.</li>
+        <li><a href="https://www.mpm.edu/research-collections/anthropology/anthropology-collections-research/mediterranean-oil-lamps/roman-empire-brief-history" target="_blank" rel="noopener noreferrer">Milwaukee Public Museum: The Roman Empire — A Brief History</a> — knapper Überblick.</li>
+        <li><a href="https://ocw.mit.edu/courses/21h-336-the-making-of-a-roman-emperor-spring-2023/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare: The Making of a Roman Emperor</a> — Hochschulmaterial zur römischen Kaiserzeit.</li>
+        <li><a href="https://www.bl.uk/stories/blogs/posts/the-last-day-of-constantinople" target="_blank" rel="noopener noreferrer">The British Library: The last day of Constantinople</a> — zum Ende des Oströmischen Reiches 1453.</li>
+      </ul>
+      <div class="callout"><strong>Tipp fürs Lernen:</strong> Nutze den Zeitstrahl als Überblick und vertiefe dann einzelne Themen. Bei einer Referatsarbeit solltest du Aussagen mit mehreren Quellen vergleichen.</div>
+    </section>
+  </main>
+  <footer><div class="foot"><div><strong>ROMA · Eine Geschichte des Römischen Reiches</strong><br>Eine Lernseite auf Deutsch · Für Schule und Neugier</div><div><a href="#top">Zurück nach oben ↑</a><br>Inhaltliche Kurzfassung, kein Ersatz für ein Fachbuch.</div></div></footer>
+  <script>
+    const menuButton=document.querySelector('.menu');
+    const navLinks=document.querySelector('.navlinks');
+    menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));navLinks.classList.toggle('open',open)});
+    navLinks.addEventListener('click',event=>{if(event.target.closest('a')){menuButton.setAttribute('aria-expanded','false');navLinks.classList.remove('open')}});
+  </script>
+</body>
+</html>
